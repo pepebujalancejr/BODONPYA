@@ -416,16 +416,14 @@
   @media (max-width: 768px) {
     /* Ocultar la web de escritorio en el móvil */
     body > nav, body > .mobile-menu, body > section, body > footer, body > .lightbox { display: none !important; }
-    body { background: #E9E2D4 !important; }
+    html, body { background-color: #E9E2D4 !important; background-image: url("/fondo-calas.jpg") !important; background-size: 100% auto !important; background-repeat: repeat-y !important; background-position: top center !important; }
     body::before, body::after { display: none !important; }
 
     #m-app {
       display: block; position: relative; min-height: 100vh; min-height: 100dvh;
       color: #2B3519; font-family: 'Cormorant Garamond', Georgia, serif;
-      background-color: #E9E2D4;
-      background-image: linear-gradient(90deg, rgba(247,243,234,.30) 0%, rgba(247,243,234,.80) 17%, rgba(247,243,234,.80) 83%, rgba(247,243,234,.30) 100%), url("/fondo-calas.jpg");
-      background-size: auto, 390px auto;
-      background-repeat: repeat, repeat-y;
+      background-color: transparent;
+      background-image: linear-gradient(90deg, rgba(247,243,234,.30) 0%, rgba(247,243,234,.80) 17%, rgba(247,243,234,.80) 83%, rgba(247,243,234,.30) 100%);
       overflow-x: hidden;
     }
     .m-page { display: none; position: relative; overflow: hidden; min-height: 100vh; min-height: 100dvh; padding: 0 1.5rem 3rem; }
@@ -462,7 +460,7 @@
     .m-link.m-r { transform: translateY(-50%); text-align: left; }
     .m-link {
       position: absolute; transform: translate(-50%, -50%); font-family: 'Pinyon', cursive; font-weight: 400;
-      font-size: clamp(1.25rem, 5.6vw, 1.6rem); color: #2B3519; line-height: 1.05; text-align: center;
+      font-size: clamp(1.1rem, 5.2vw, 1.6rem); color: #2B3519; line-height: 1.05; text-align: center;
       text-decoration: underline; text-decoration-color: rgba(92,107,58,.55); text-decoration-thickness: 1.5px;
       text-underline-offset: 5px; cursor: pointer; padding: .35rem .5rem; white-space: nowrap; background: none; border: 0;
       -webkit-tap-highlight-color: transparent;
@@ -921,7 +919,7 @@
       <div class="m-vara">
         <img src="/flores/vara-acuarela.webp" alt="" width="488" height="1400" />
         <button class="m-link m-l" style="top:31.5%" onclick="mGo('llegar')">Cómo llegar</button>
-        <button class="m-link m-r" style="top:37.9%;left:86%" onclick="mGo('confirmacion')">Confirmación</button>
+        <button class="m-link m-r" style="top:37.9%;left:84%" onclick="mGo('confirmacion')">Confirmación</button>
         <button class="m-link m-l" style="top:46.2%" onclick="mGo('regalo')">Lista<br>de bodas</button>
         <button class="m-link m-r" style="top:61.5%;left:70%" onclick="mGo('alojamientos')">Alojamientos</button>
         <button class="m-link m-l" style="top:67.1%" onclick="mGo('programa')">Programa</button>
